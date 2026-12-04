@@ -5,3 +5,4 @@ data:
       - τι καιρό [θα] κάνει
     example: πώς είναι ο καιρός
     response: default
+    speech_to_phrase: true

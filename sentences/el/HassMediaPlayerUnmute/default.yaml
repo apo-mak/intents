@@ -6,3 +6,10 @@ data:
       - "(επανάφερε τον ήχο | βγάλε (τη | την) σίγαση) [<here>]"
     example: άρση σίγασης
     response: default
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "επανάφερε τον ήχο"
+      - "βγάλε (τη|την) σίγαση"
+    example: "επανάφερε τον ήχο"
+    response: default
+    speech_to_phrase: true

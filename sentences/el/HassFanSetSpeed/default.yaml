@@ -5,3 +5,9 @@ data:
       - "[<set>] [την] ταχύτητα [του] ανεμιστήρα [<here>] [στο] {fan_speed:percentage}[%| τοις εκατό]"
     example: ρύθμισε τον ανεμιστήρα στο 50%
     response: default
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "ρύθμισε την ταχύτητα του ανεμιστήρα στο {fan_speed:percentage} τοις εκατό"
+    example: "ρύθμισε την ταχύτητα του ανεμιστήρα στο 50 τοις εκατό"
+    response: default
+    speech_to_phrase: true

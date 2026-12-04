@@ -16,3 +16,19 @@ data:
       - (μείωσε | κατέβασε) [την] ένταση [κατά] {volume_step_down:volume_step}[%| τοις εκατό]
     example: μείωσε την ένταση κατά 10%
     response: default
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "{volume_step} την ένταση"
+    example: "αύξησε την ένταση"
+    response: default
+    speech_to_phrase: true
+  - sentences:
+      - "(αύξησε|ανέβασε) την ένταση κατά {volume_step_up:volume_step} τοις εκατό"
+    example: "αύξησε την ένταση κατά 10 τοις εκατό"
+    response: default
+    speech_to_phrase: true
+  - sentences:
+      - "(μείωσε|κατέβασε) την ένταση κατά {volume_step_down:volume_step} τοις εκατό"
+    example: "μείωσε την ένταση κατά 10 τοις εκατό"
+    response: default
+    speech_to_phrase: true

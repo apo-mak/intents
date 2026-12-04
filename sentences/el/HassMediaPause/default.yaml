@@ -5,3 +5,9 @@ data:
       - σταμάτα [την αναπαραγωγή]
     example: παύση
     response: default
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "σταμάτα την αναπαραγωγή"
+    example: "σταμάτα την αναπαραγωγή"
+    response: default
+    speech_to_phrase: true

@@ -5,3 +5,10 @@ data:
       - (πάμε στο επόμενο [(κομμάτι | τραγούδι)] | παράλειψε [(αυτό το κομμάτι | το τραγούδι)])
     example: επόμενο κομμάτι
     response: default
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "επόμενο (κομμάτι|τραγούδι)"
+      - "πάμε στο επόμενο (κομμάτι|τραγούδι)"
+    example: "πάμε στο επόμενο τραγούδι"
+    response: default
+    speech_to_phrase: true

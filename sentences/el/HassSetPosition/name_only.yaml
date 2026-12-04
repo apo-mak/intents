@@ -5,3 +5,10 @@ data:
     example: ρύθμισε το Roller στο 50%
     name_domains: default
     response: default
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "ρύθμισε [(το|τη|την|τον)] {name} στο {position} τοις εκατό"
+    example: "ρύθμισε την Κουρτίνα στο 50 τοις εκατό"
+    name_domains: default
+    response: default
+    speech_to_phrase: true

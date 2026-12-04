@@ -11,3 +11,16 @@ data:
     example: σβήσε τους ανεμιστήρες
     inferred_domain: fan
     response: fans_area
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "σβήσε τα φώτα [εδώ]"
+    example: "σβήσε τα φώτα εδώ"
+    inferred_domain: light
+    response: lights_area
+    speech_to_phrase: true
+  - sentences:
+      - "κλείσε τους ανεμιστήρες"
+    example: "κλείσε τους ανεμιστήρες"
+    inferred_domain: fan
+    response: fans_area
+    speech_to_phrase: true

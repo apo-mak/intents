@@ -4,3 +4,9 @@ data:
       - "(συνέχισε|επανάλαβε|ξεκίνα ξανά) [(το|την|μου)] <timer> [μου]"
     example: συνέχισε το χρονόμετρο
     response: default
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "συνέχισε το χρονόμετρο"
+    example: "συνέχισε το χρονόμετρο"
+    response: default
+    speech_to_phrase: true

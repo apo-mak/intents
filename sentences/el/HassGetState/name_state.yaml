@@ -34,3 +34,23 @@ data:
     name_domains:
       - binary_sensor
     response: one_yesno
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "είναι [(το|η|ο)] {name} {on_off_states:state}"
+    example: "είναι το Φως Κουζίνας αναμμένο"
+    name_domains: on_off
+    response: one_yesno
+    speech_to_phrase: true
+  - sentences:
+      - "είναι [(το|η|ο)] {name} {cover_states:state}"
+    example: "είναι η Γκαραζόπορτα ανοιχτή"
+    name_domains: open_closed
+    response: one_yesno
+    speech_to_phrase: true
+  - sentences:
+      - "είναι [(το|η|ο)] {name} {lock_states:state}"
+    example: "είναι η Μπροστινή Πόρτα κλειδωμένη"
+    name_domains:
+      - lock
+    response: one_yesno
+    speech_to_phrase: true

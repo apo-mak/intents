@@ -10,3 +10,10 @@ data:
     example: άνοιξε τους ανεμιστήρες στον πρώτο όροφο
     inferred_domain: fan
     response: fans_floor
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "άναψε τα φώτα (στον|στο) {floor} όροφο"
+    example: "άναψε τα φώτα στον πρώτο όροφο"
+    inferred_domain: light
+    response: lights_floor
+    speech_to_phrase: true

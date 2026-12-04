@@ -9,3 +9,12 @@ data:
     name_domains:
       - light
     response: brightness
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "ρύθμισε [(το|τη|την|τον)] {name} στο {brightness} τοις εκατό"
+      - "ρύθμισε τη φωτεινότητα (του|της) {name} στο {brightness} τοις εκατό"
+    example: "ρύθμισε τη Λάμπα στο 50 τοις εκατό"
+    name_domains:
+      - light
+    response: brightness
+    speech_to_phrase: true

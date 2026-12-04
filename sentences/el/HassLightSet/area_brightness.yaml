@@ -6,3 +6,10 @@ data:
     example: ρύθμισε τη φωτεινότητα στο σαλόνι στο 50%
     inferred_domain: light
     response: brightness
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "ρύθμισε τη φωτεινότητα (στο|στη|στην) {area} στο {brightness} τοις εκατό"
+    example: "ρύθμισε τη φωτεινότητα στο Σαλόνι στο 50 τοις εκατό"
+    inferred_domain: light
+    response: brightness
+    speech_to_phrase: true

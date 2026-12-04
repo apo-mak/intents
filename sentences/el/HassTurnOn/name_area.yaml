@@ -30,3 +30,10 @@ data:
     name_domains:
       - lock
     response: lock
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "(άναψε|άνοιξε) (το|τη|την|τον) {name} (στο|στη|στην|στον) {area}"
+    example: "άναψε το Φωτιστικό στην Κουζίνα"
+    name_domains: default
+    response: default
+    speech_to_phrase: true

@@ -8,3 +8,10 @@ data:
       - άκυρο
     example: άστο
     response: default
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "ξέχνα το"
+      - "άκυρο"
+    example: "ξέχνα το"
+    response: default
+    speech_to_phrase: true

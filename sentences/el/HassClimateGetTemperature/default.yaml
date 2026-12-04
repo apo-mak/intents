@@ -6,3 +6,9 @@ data:
       - πόσο (κρύο | ζεστό) (είναι | κάνει) [<here>]
     example: ποια είναι η θερμοκρασία
     response: default
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "ποια είναι η θερμοκρασία [εδώ]"
+    example: "ποια είναι η θερμοκρασία εδώ"
+    response: default
+    speech_to_phrase: true

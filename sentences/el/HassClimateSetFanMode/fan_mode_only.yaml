@@ -4,3 +4,9 @@ data:
       - "<set> [τη] λειτουργία [του] ανεμιστήρα [<here>] σε {fan_mode}"
     example: όρισε τη λειτουργία του ανεμιστήρα σε αυτόματο
     response: default
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "ρύθμισε τη λειτουργία του ανεμιστήρα σε {fan_mode}"
+    example: "ρύθμισε τη λειτουργία του ανεμιστήρα σε αυτόματο"
+    response: default
+    speech_to_phrase: true

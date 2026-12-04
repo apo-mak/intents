@@ -9,3 +9,10 @@ data:
       - θέλω να μάθω την ώρα
     example: τι ώρα είναι
     response: default
+  # Speech-to-Phrase: lean subset of the block(s) above.
+  - sentences:
+      - "τι ώρα είναι [τώρα]"
+      - "πες μου την ώρα"
+    example: "τι ώρα είναι τώρα"
+    response: default
+    speech_to_phrase: true
